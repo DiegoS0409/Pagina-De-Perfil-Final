@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Perfil de Usuario</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <nav class="barra-navegacion">
+        <div class="contenedor-nav">
+            <h1 class="titulo-nav"><a href="#">Perfil</a></h1>
+            <ul class="nav-enlaces">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Mi Perfil</a></li>
+                <li><a href="#">Encontrar Conexiones</a></li>
+            </ul>
+            <button class="boton-sesion">Cerrar Sesión</button>
+        </div>
+    </nav>
+
+    <div class="contenedor-pagina">
+
+        <div class="columna-izquierda">
+            
+            <div class="tarjeta">
+                <div class="tarjeta-encabezado-cian">
+                    <img class="foto-perfil" src="img/Diego.jpg" alt="Mi Foto">
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <h1>Diego Del Valle</h1>
+                    <p class="ubicacion">Puerto Montt, Chile</p>
+                    <p>Programador Back-End | Front-End</p>
+                    <p class="biografia">Apasionado por la programación y con mucha motivación para lo que sigue.</p>
+                    <a href="#" class="editar-perfil">
+                        <i class="fa-solid fa-pencil"></i> Edit profile
+                    </a>
+                </div>
+            </div>
+
+            <div class="tarjeta">
+                <div class="tarjeta-cabecera-oscura">
+                    <h3>Education</h3>
+                </div>
+                <div class="tarjeta-cuerpo">
+                    <p><strong>Skill Nest - Bootcamp de Desarrollo Full Stack</strong></p>
+                    <p class="fecha">Agosto 2025 - Noviembre 2025</p>
+                </div>
+            </div>
+
+        </div>
+
+        <aside class="columna-derecha">
+
+            <div class="tarjeta">
+                <div class="tarjeta-cabecera-oscura">
+                    <h3><span class="circulo-notificacion">2</span> Solicitudes de Conexión</h3>
+                </div>
+                <ul class="lista-conexiones">
+                    <li class="item-conexion">
+                        <div class="info-conexion">
+                            <img src="img/Yeser.jpg">
+                            <span>Yeser</span>
+                        </div>
+                        <div class="acciones">
+                            <button class="boton-icono aceptar">✓</button>
+                            <button class="boton-icono rechazar">✗</button>
+                        </div>
+                    </li>
+                    <li class="item-conexion">
+                        <div class="info-conexion">
+                            <img src="img/Daniela.webp" alt="Amira El-Masry">
+                            <span>Daniela</span>
+                        </div>
+                        <div class="acciones">
+                            <button class="boton-icono aceptar">✓</button>
+                            <button class="boton-icono rechazar">✗</button>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="tarjeta">
+                <div class="tarjeta-cabecera-oscura">
+                    <h3><span class="circulo-notificacion">500+</span> Tus Conexiones</h3>
+                </div>
+                <ul class="lista-conexiones">
+                    <li class="item-conexion">
+                            <div class="info-conexion">
+                            <img src="img/Persona 1.jpg">
+                            <span>Adrian Gonzales</span>
+                        </div>
+                    </li>
+                    <li class="item-conexion">
+                            <div class="info-conexion">
+                            <img src="img/Persona 2.jpg">
+                            <span>Sergio Delgado</span>
+                        </div>
+                    </li>
+                    <li class="item-conexion">
+                            <div class="info-conexion">
+                            <img src="img/Persona 3.jpg">
+                            <span>Felipe Matus</span>
+                        </div>
+                    </li>
+                        <li class="item-conexion">
+                            <div class="info-conexion">
+                            <img src="img/Persona 4.webp">
+                            <span>Mateo Hernández</span>
+                        </div>
+                    </li>
+                        <li class="item-conexion">
+                            <div class="info-conexion">
+                            <img src="img/Persona 5.jpg">
+                            <span>Gabriela Muñoz</span>
+                            </div>
+                        </li>
+                </ul>
+                </div>
+            </div>
+            
+        </aside>
+
+    </div>
+
+</body>
+</html>
